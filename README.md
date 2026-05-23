@@ -5,13 +5,13 @@
 </p>
 
 <h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"> 
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px">
   Hey There, I'm Jaikanth
 </h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Consultant+at+Deloitte;Full+Stack+Developer;AI+%7C+RAG+%7C+Cloud+Engineer;Building+Scalable+Enterprise+Solutions;Java+%7C+SpringBoot+%7C+AWS+%7C+Kubernetes" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=1000&lines=Java+Full+Stack+Developer;Consultant+at+Deloitte;Aspiring+AI+Engineer;Building+AI+Projects+with+RAG+and+Automation;Java+%7C+SpringBoot+%7C+AI+%7C+AWS+%7C+Kubernetes" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,19 +19,21 @@
 
 # 🚀 About Me
 
-💼 Consultant at **Deloitte** with **5 years of experience** building enterprise-grade applications and scalable cloud-native systems.
+💼 Java Full Stack Developer and Consultant at **Deloitte** with **5 years of experience** building enterprise-grade applications and scalable cloud-native systems.
 
-🧠 Passionate about **AI Engineering**, **RAG Architectures**, **Automation**, and **Distributed Systems**.
+🤖 Currently transitioning deeper into the world of **Artificial Intelligence**, actively learning and building real-world **AI Projects**, **RAG Applications**, and intelligent automation systems.
 
-⚡ I enjoy creating impactful solutions using modern technologies while continuously exploring the future of AI-driven software engineering.
+🧠 Passionate about combining traditional full-stack engineering with modern AI technologies to create next-generation enterprise solutions.
 
-🎥 I also create content across platforms like **YouTube**, **Medium**, and **Instagram**, sharing insights on development, AI, cloud, and tech trends.
+⚡ I enjoy building scalable backend systems, cloud-native architectures, and AI-powered applications that solve real business problems.
+
+🎥 I also create content across platforms like **YouTube**, **Medium**, and **Instagram**, sharing insights on Java, Full Stack Development, AI, Cloud, and emerging technologies.
 
 ### 🌟 Fun Facts About Me
 
-* 🔥 I love building AI-powered enterprise applications
+* 🤖 Aspiring AI Engineer building hands-on AI projects
 * ☕ Coffee + Coding + Music = Perfect Productivity Mode
-* 🚀 Exploring Generative AI, RAG Pipelines & Automation with N8N
+* 🚀 Exploring Generative AI, RAG Pipelines & AI Automation with N8N
 * 🌍 Passionate about cloud-native scalable architectures
 * 📚 Constant learner focused on modern software engineering trends
 
@@ -123,11 +125,12 @@
 
 # ⚡ Currently Exploring
 
-* 🤖 Enterprise AI Applications
+* 🤖 Generative AI & Enterprise AI Applications
 * 🧠 Retrieval-Augmented Generation (RAG)
-* ☁️ AWS Cloud & Kubernetes
-* 🔄 Workflow Automation using N8N
-* 🚀 Scalable Microservices Architecture
+* 🔗 AI Integrations & Workflow Automation using N8N
+* ☁️ AWS Cloud, Docker & Kubernetes
+* 🚀 Scalable Java Microservices Architecture
+* 📚 Advanced AI Engineering Concepts & Real-World AI Projects
 
 ---
 
@@ -158,4 +161,5 @@
 </h3>
 
 <h3 align="center">
-  🚀 Thanks for visiting my
+  🚀 Thanks for visiting my profile!
+</h3>
